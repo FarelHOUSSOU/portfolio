@@ -1,0 +1,78 @@
+# ============================================================
+# .gitignore — Portfolio HOUSSOU Farel
+# ============================================================
+
+# ── Fichiers sensibles ────────────────────────────────────────
+config/config.php
+.env
+.env.local
+.env.production
+
+# ── Scripts one-shot à ne jamais committer ────────────────────
+setup_admin.php
+admin_diag.php
+
+# ── Dépendances ───────────────────────────────────────────────
+vendor/
+node_modules/
+
+# ── Sauvegardes et exports SQL ────────────────────────────────
+*.sql.gz
+*.sql.bak
+backups/
+dumps/
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+error_log
+
+# ── Uploads utilisateurs ──────────────────────────────────────
+uploads/
+storage/
+
+# ── Cache ─────────────────────────────────────────────────────
+cache/
+tmp/
+temp/
+*.cache
+
+# ── Système Windows ──────────────────────────────────────────
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ── Système macOS ────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Système Linux ────────────────────────────────────────────
+*~
+.fuse_hidden*
+.nfs*
+
+# ── Éditeurs & IDEs ──────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+nbproject/
+
+# ── PHPStorm ─────────────────────────────────────────────────
+.php_cs.cache
+.phpunit.result.cache
+
+# ── Composer lock (décommenter si lib publique) ───────────────
+# composer.lock

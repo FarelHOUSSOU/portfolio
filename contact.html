@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez HOUSSOU Farel pour votre projet web, application SaaS ou intégration IA. Réponse garantie sous 24h.">
+  <title>Contact — HOUSSOU Farel</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar-custom" role="navigation" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-inner">
+        <a href="index.html" class="nav-logo" aria-label="Retour à l'accueil">
+          <div class="logo-mark" aria-hidden="true">HF</div>
+          <div>
+            <div class="logo-name">HOUSSOU Farel</div>
+            <div class="logo-role">Full Stack Developer</div>
+          </div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html#accueil">Accueil</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="index.html#about">À propos</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="contact.html" class="nav-cta">
+            Discutons <i class="ri-arrow-right-up-line"></i>
+          </a>
+          <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-nav">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#services">Services</a>
+        <a href="projets.html">Projets</a>
+        <a href="index.html#about">À propos</a>
+        <a href="contact.html" class="mobile-cta">Discutons →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header" aria-labelledby="contact-page-title">
+    <div class="page-header-glow" aria-hidden="true"></div>
+    <div class="container" style="position:relative;z-index:1;">
+      <div data-aos="fade-up">
+        <span class="section-tag">Nouvelle collaboration</span>
+        <h1 id="contact-page-title">
+          Parlons de votre<br>
+          <span class="text-gradient">projet</span>
+        </h1>
+        <p>Une idée, un besoin, une question ? Je lis tous mes messages et réponds sous 24h.
+          La première conversation ne coûte rien — et elle peut tout changer.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       SECTION CONTACT
+       ============================================================ -->
+  <section class="section-pad" aria-labelledby="contact-form-title">
+    <div class="container">
+      <div class="contact-wrap">
+
+        <!-- Formulaire -->
+        <div data-aos="fade-right">
+          <div class="contact-form-box">
+            <h2 id="contact-form-title">Envoyez un message</h2>
+            <p>Décrivez votre projet ou votre besoin. Plus vous êtes précis, plus ma réponse sera utile.</p>
+
+            <!-- Formulaire -->
+            <form class="contact-form" novalidate aria-label="Formulaire de contact">
+
+              <!-- Honeypot anti-spam : invisible pour les humains, rempli par les bots -->
+              <input type="text" name="website" style="display:none;" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="prenom">Prénom *</label>
+                  <input type="text" id="prenom" name="prenom" class="form-input"
+                         placeholder="Votre prénom" required autocomplete="given-name">
+                  <span class="field-error" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="nom">Nom *</label>
+                  <input type="text" id="nom" name="nom" class="form-input"
+                         placeholder="Votre nom" required autocomplete="family-name">
+                  <span class="field-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">Email *</label>
+                <input type="email" id="email" name="email" class="form-input"
+                       placeholder="votre@email.com" required autocomplete="email">
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="type_projet">Type de projet *</label>
+                <select id="type_projet" name="type_projet" class="form-input" required>
+                  <option value="">Sélectionner un type…</option>
+                  <option value="site_web">Site web professionnel</option>
+                  <option value="app_web">Application web</option>
+                  <option value="saas">Solution SaaS</option>
+                  <option value="ia">Intégration IA</option>
+                  <option value="wordpress">Site WordPress</option>
+                  <option value="maintenance">Maintenance / Support</option>
+                  <option value="autre">Autre</option>
+                </select>
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="budget">Budget approximatif</label>
+                <select id="budget" name="budget" class="form-input">
+                  <option value="">Sélectionner une fourchette…</option>
+                  <option value="<500">Moins de 500 €</option>
+                  <option value="500-1000">500 – 1 000 €</option>
+                  <option value="1000-3000">1 000 – 3 000 €</option>
+                  <option value="3000+">Plus de 3 000 €</option>
+                  <option value="discuter">À discuter</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">Votre message *</label>
+                <textarea id="message" name="message" class="form-input"
+                          placeholder="Décrivez votre projet, vos objectifs, vos contraintes…" required></textarea>
+                <span class="field-error" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn-accent form-submit">
+                <span class="btn-label">Envoyer le message</span>
+                <i class="ri-send-plane-line" aria-hidden="true"></i>
+              </button>
+
+            </form>
+
+            <!-- Message succès -->
+            <div class="form-success d-none" role="alert" aria-live="polite">
+              <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+              <h3>Message envoyé !</h3>
+              <p>Merci pour votre message. Je vous répondrai dans les 24 heures avec une première analyse de votre besoin.</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Infos contact -->
+        <div data-aos="fade-left" data-aos-delay="100">
+          <div class="contact-info-box">
+
+            <!-- Disponibilité -->
+            <div class="contact-info-card">
+              <div class="avail-status" style="margin-bottom:24px;">
+                <div class="avail-dot" aria-hidden="true"></div>
+                Disponible pour nouveaux projets
+              </div>
+
+              <h3>Coordonnées directes</h3>
+              <div class="contact-method">
+                <div class="c-method-icon" aria-hidden="true">
+                  <i class="ri-mail-line"></i>
+                </div>
+                <div>
+                  <div class="c-method-label">Email</div>
+                  <a href="mailto:houssoufarel@gmail.com" class="c-method-value">houssoufarel@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="c-method-icon" aria-hidden="true">
+                  <i class="ri-github-fill"></i>
+                </div>
+                <div>
+                  <div class="c-method-label">GitHub</div>
+                  <a href="https://github.com/FarelHOUSSOU" target="_blank" rel="noopener noreferrer"
+                     class="c-method-value">github.com/HoussouFarel</a>
+                </div>
+              </div>
+              <div class="contact-method">
+                <div class="c-method-icon" aria-hidden="true">
+                  <i class="ri-linkedin-fill"></i>
+                </div>
+                <div>
+                  <div class="c-method-label">LinkedIn</div>
+                  <a href="#" target="_blank" rel="noopener noreferrer"
+                     class="c-method-value">HOUSSOU Farel</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Process -->
+            <div class="contact-info-card">
+              <h3>Comment ça se passe</h3>
+              <div style="display:flex;flex-direction:column;gap:18px;margin-top:4px;">
+
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <div style="width:28px;height:28px;background:var(--accent-dim);border:1px solid var(--accent-border);
+                              border-radius:50%;display:flex;align-items:center;justify-content:center;
+                              font-size:0.7rem;font-weight:700;color:var(--accent);flex-shrink:0;">01</div>
+                  <div>
+                    <div style="font-weight:600;font-size:0.9rem;color:var(--text-primary);margin-bottom:3px;">Vous décrivez votre projet</div>
+                    <div style="font-size:0.82rem;color:var(--text-secondary);">Via ce formulaire ou par email direct.</div>
+                  </div>
+                </div>
+
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <div style="width:28px;height:28px;background:var(--accent-dim);border:1px solid var(--accent-border);
+                              border-radius:50%;display:flex;align-items:center;justify-content:center;
+                              font-size:0.7rem;font-weight:700;color:var(--accent);flex-shrink:0;">02</div>
+                  <div>
+                    <div style="font-weight:600;font-size:0.9rem;color:var(--text-primary);margin-bottom:3px;">Je vous réponds sous 24h</div>
+                    <div style="font-size:0.82rem;color:var(--text-secondary);">Avec une première analyse et des questions si besoin.</div>
+                  </div>
+                </div>
+
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <div style="width:28px;height:28px;background:var(--accent-dim);border:1px solid var(--accent-border);
+                              border-radius:50%;display:flex;align-items:center;justify-content:center;
+                              font-size:0.7rem;font-weight:700;color:var(--accent);flex-shrink:0;">03</div>
+                  <div>
+                    <div style="font-weight:600;font-size:0.9rem;color:var(--text-primary);margin-bottom:3px;">On cadre ensemble le projet</div>
+                    <div style="font-size:0.82rem;color:var(--text-secondary);">Objectifs, délais, budget — un devis clair et gratuit.</div>
+                  </div>
+                </div>
+
+                <div style="display:flex;gap:14px;align-items:flex-start;">
+                  <div style="width:28px;height:28px;background:var(--accent);
+                              border-radius:50%;display:flex;align-items:center;justify-content:center;
+                              font-size:0.7rem;font-weight:700;color:#000;flex-shrink:0;">04</div>
+                  <div>
+                    <div style="font-weight:600;font-size:0.9rem;color:var(--text-primary);margin-bottom:3px;">On construit votre solution</div>
+                    <div style="font-size:0.82rem;color:var(--text-secondary);">Du concept à la mise en production, avec suivi régulier.</div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Engagement -->
+            <div class="contact-info-card" style="background:var(--accent-dim);border-color:var(--accent-border);">
+              <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;
+                          color:var(--accent);margin-bottom:12px;">Engagement</div>
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <div style="display:flex;align-items:center;gap:10px;font-size:0.875rem;color:var(--text-secondary);">
+                  <i class="ri-checkbox-circle-line" style="color:var(--accent);" aria-hidden="true"></i>
+                  Devis gratuit et sans engagement
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;font-size:0.875rem;color:var(--text-secondary);">
+                  <i class="ri-checkbox-circle-line" style="color:var(--accent);" aria-hidden="true"></i>
+                  Réponse garantie sous 24h
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;font-size:0.875rem;color:var(--text-secondary);">
+                  <i class="ri-checkbox-circle-line" style="color:var(--accent);" aria-hidden="true"></i>
+                  Code source livré et documenté
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;font-size:0.875rem;color:var(--text-secondary);">
+                  <i class="ri-checkbox-circle-line" style="color:var(--accent);" aria-hidden="true"></i>
+                  Suivi post-livraison assuré
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-mark" aria-hidden="true">HF</div>
+            <div>
+              <div class="logo-name">HOUSSOU Farel</div>
+              <div class="logo-role">Full Stack Developer</div>
+            </div>
+          </a>
+          <p>Développeur Full Stack spécialisé en solutions web sur mesure, applications SaaS et intégration de l'intelligence artificielle.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="index.html#about">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:houssoufarel@gmail.com">houssoufarel@gmail.com</a></li>
+          </ul>
+          <div class="mt-4">
+            <h4>Réseaux</h4>
+            <div class="footer-socials">
+              <a href="https://github.com/FarelHOUSSOU" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                <i class="ri-github-fill"></i>
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                <i class="ri-linkedin-fill"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 HOUSSOU Farel. Tous droits réservés.</p>
+        <p>Conçu & développé avec précision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
+
+</body>
+</html>

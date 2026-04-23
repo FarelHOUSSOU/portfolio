@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HOUSSOU Farel — Développeur Full Stack spécialisé en développement web sur mesure, applications SaaS et intégration IA. Solutions digitales complètes.">
+  <meta property="og:title" content="HOUSSOU Farel — Développeur Full Stack & Studio Digital">
+  <meta property="og:description" content="Je transforme vos idées en solutions web qui créent de la valeur.">
+  <meta property="og:type" content="website">
+  <title>HOUSSOU Farel — Développeur Full Stack & Studio Digital</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+
+  <!-- Barre de progression -->
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav class="navbar-custom" role="navigation" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-inner">
+
+        <!-- Logo -->
+        <a href="index.html" class="nav-logo" aria-label="Accueil HOUSSOU Farel">
+          <div class="logo-mark" aria-hidden="true">HF</div>
+          <div>
+            <div class="logo-name">HOUSSOU Farel</div>
+            <div class="logo-role">Full Stack Developer</div>
+          </div>
+        </a>
+
+        <!-- Nav links (desktop) -->
+        <ul class="nav-links" aria-label="Menu principal">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#about">À propos</a></li>
+        </ul>
+
+        <!-- CTA + hamburger -->
+        <div class="d-flex align-items-center gap-3">
+          <a href="contact.html" class="nav-cta">
+            Discutons <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+          </a>
+          <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile nav -->
+      <div class="mobile-nav" aria-label="Menu mobile">
+        <a href="#accueil">Accueil</a>
+        <a href="#services">Services</a>
+        <a href="#projets">Projets</a>
+        <a href="#about">À propos</a>
+        <a href="contact.html" class="mobile-cta">Discutons →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" id="accueil" aria-label="Présentation principale">
+
+    <!-- Visuel -->
+    <div class="hero-visual" aria-hidden="true">
+      <img src="img/WhatsApp Image 2026-04-23 at 12.00.11.jpeg"
+           alt=""
+           class="hero-photo">
+      <div class="hero-overlay"></div>
+      <div class="hero-glow"></div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7 col-xl-6">
+          <div class="hero-content">
+
+            <!-- Badge disponibilité -->
+            <div class="hero-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              Disponible pour nouveaux projets
+            </div>
+
+            <p class="hero-eyebrow">HOUSSOU Farel</p>
+
+            <h1 class="hero-title">
+              Je transforme vos idées en
+              <span class="text-gradient">solutions web</span>
+              qui créent de la valeur.
+            </h1>
+
+            <p class="hero-subtitle">
+              Développeur Full Stack spécialisé en développement web sur mesure,
+              architecture d'applications SaaS et intégration de l'intelligence artificielle.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#projets" class="btn-accent">
+                Voir mes projets
+                <i class="ri-arrow-down-line" aria-hidden="true"></i>
+              </a>
+              <a href="contact.html" class="btn-ghost">
+                Parlons de votre projet
+                <i class="ri-arrow-right-line" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero-stats" aria-label="Statistiques clés">
+              <div class="stat-item">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">Projets réalisés</span>
+              </div>
+              <div class="stat-sep" aria-hidden="true"></div>
+              <div class="stat-item">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Technologies maîtrisées</span>
+              </div>
+              <div class="stat-sep" aria-hidden="true"></div>
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Orienté résultats</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="scroll-label">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CREDO / MANIFESTE
+       ============================================================ -->
+  <section class="section-pad section-alt" id="credo" aria-labelledby="credo-title">
+    <div class="container">
+      <div class="section-header centered" data-aos="fade-up">
+        <span class="section-tag">Ma philosophie</span>
+        <h2 id="credo-title" class="credo-statement">
+          Je ne livre pas du code.<br>
+          Je construis des <span class="text-gradient">systèmes</span> qui résolvent de vrais problèmes.
+        </h2>
+        <p class="mx-auto" style="max-width:600px;">
+          Chaque projet est traité comme un problème métier à résoudre, pas comme une liste de fonctionnalités à cocher.
+          Je réfléchis architecture, logique produit et expérience utilisateur avant d'écrire la première ligne de code.
+        </p>
+      </div>
+
+      <div class="credo-grid">
+
+        <div class="credo-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="credo-icon" aria-hidden="true">
+            <i class="ri-stack-line"></i>
+          </div>
+          <h3>Pensé pour durer</h3>
+          <p>J'écris du code structuré, maintenable et documenté. Pas de solutions de court terme qui deviennent des dettes techniques.</p>
+        </div>
+
+        <div class="credo-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="credo-icon" aria-hidden="true">
+            <i class="ri-focus-3-line"></i>
+          </div>
+          <h3>Orienté produit</h3>
+          <p>Je comprends le besoin métier derrière chaque demande technique. Ce qui compte, c'est la valeur délivrée, pas la complexité du code.</p>
+        </div>
+
+        <div class="credo-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="credo-icon" aria-hidden="true">
+            <i class="ri-bar-chart-grouped-line"></i>
+          </div>
+          <h3>Conçu pour évoluer</h3>
+          <p>Mes architectures sont pensées pour grandir avec votre projet. Scalabilité et flexibilité ne sont pas des options, ce sont des principes.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES
+       ============================================================ -->
+  <section class="section-pad" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Ce que je construis</span>
+        <h2 id="services-title">Une offre complète,<br>du concept à la <span class="text-gradient">mise en production</span></h2>
+        <p>Développement web, SaaS, IA — je couvre l'ensemble du cycle de vie de votre projet digital avec méthode et précision.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-num">01</div>
+          <div class="service-icon" aria-hidden="true"><i class="ri-code-s-slash-line"></i></div>
+          <h3>Développement Web Sur Mesure</h3>
+          <p>Sites vitrines, landing pages et applications web taillés pour vos besoins précis. Design soigné, code propre, performance optimisée.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="service-num">02</div>
+          <div class="service-icon" aria-hidden="true"><i class="ri-window-line"></i></div>
+          <h3>Applications Web & SaaS</h3>
+          <p>Conception et développement d'applications web complètes. Architecture robuste, UX pensée, logique métier bien structurée.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="service-num">03</div>
+          <div class="service-icon" aria-hidden="true"><i class="ri-server-line"></i></div>
+          <h3>Backend & Architecture Système</h3>
+          <p>APIs robustes, bases de données bien conçues, logique serveur fiable. Je construis l'infrastructure invisible qui fait tenir le tout.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-num">04</div>
+          <div class="service-icon" aria-hidden="true"><i class="ri-robot-2-line"></i></div>
+          <h3>Intégration Intelligence Artificielle</h3>
+          <p>Intégration d'outils IA dans vos systèmes existants. Automatisation intelligente, fonctionnalités augmentées, gain de productivité concret.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="service-num">05</div>
+          <div class="service-icon" aria-hidden="true"><i class="ri-wordpress-line"></i></div>
+          <h3>WordPress & CMS Professionnels</h3>
+          <p>Sites WordPress performants, thèmes sur mesure, extensions configurées. Pour ceux qui veulent garder le contrôle éditorial.</p>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+          <div class="service-num">06</div>
+          <div class="service-icon" aria-hidden="true"><i class="ri-tools-line"></i></div>
+          <h3>Maintenance & Accompagnement</h3>
+          <p>Suivi, mise à jour, optimisation et évolution de votre projet dans la durée. Un partenaire technique, pas juste un prestataire ponctuel.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       LANDSAFE — CASE STUDY
+       ============================================================ -->
+  <section class="section-pad section-alt" id="landsafe" aria-labelledby="landsafe-title">
+    <div class="container">
+      <div class="landsafe-wrap">
+
+        <!-- Contenu gauche -->
+        <div data-aos="fade-right">
+          <div class="landsafe-badge">
+            <i class="ri-star-line" aria-hidden="true"></i>
+            Projet Phare
+          </div>
+
+          <h2 id="landsafe-title" class="landsafe-title">
+            LandSafe —<br>
+            Sécuriser la gestion<br>
+            <span class="text-gradient">foncière par le digital</span>
+          </h2>
+
+          <p class="landsafe-desc">
+            Une application web complète conçue pour digitaliser, structurer et sécuriser
+            la gestion des biens fonciers — un secteur longtemps resté dans l'opacité.
+          </p>
+
+          <div class="landsafe-steps">
+            <div class="landsafe-step">
+              <span class="step-num">01</span>
+              <div class="step-body">
+                <h4>Problème identifié</h4>
+                <p>Le secteur foncier souffre d'un manque de digitalisation : documents éparpillés, traçabilité inexistante, risques de litiges liés à une gestion manuelle et opaque.</p>
+              </div>
+            </div>
+            <div class="landsafe-step">
+              <span class="step-num">02</span>
+              <div class="step-body">
+                <h4>Solution conçue</h4>
+                <p>Application web centralisant les informations foncières, sécurisant les données et offrant une interface claire pour tous les acteurs impliqués dans les transactions.</p>
+              </div>
+            </div>
+            <div class="landsafe-step">
+              <span class="step-num">03</span>
+              <div class="step-body">
+                <h4>Valeur délivrée</h4>
+                <p>Réduction des risques de conflits, traçabilité totale des opérations, accès sécurisé aux données et gain de temps significatif sur l'ensemble des processus de gestion.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-badges" aria-label="Technologies utilisées">
+            <span class="tech-badge">PHP</span>
+            <span class="tech-badge">Laravel</span>
+            <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">JavaScript</span>
+            <span class="tech-badge">Bootstrap</span>
+          </div>
+
+          <a href="https://github.com/HoussouFarel" target="_blank" rel="noopener noreferrer" class="btn-accent">
+            <i class="ri-github-fill" aria-hidden="true"></i>
+            Voir sur GitHub
+          </a>
+        </div>
+
+        <!-- Mockup CSS droite -->
+        <div data-aos="fade-left" data-aos-delay="100">
+          <div class="landsafe-mockup float-anim" aria-hidden="true">
+            <!-- Browser bar -->
+            <div class="mock-bar">
+              <div class="mock-dots">
+                <div class="mock-dot"></div>
+                <div class="mock-dot"></div>
+                <div class="mock-dot"></div>
+              </div>
+              <div class="mock-url">landsafe.app / dashboard</div>
+            </div>
+
+            <!-- App content -->
+            <div class="mock-body">
+              <!-- Top bar -->
+              <div class="mock-topbar">
+                <div class="mock-logo-txt">LandSafe</div>
+                <div class="mock-nav">
+                  <div class="mock-nav-item" style="width:48px;"></div>
+                  <div class="mock-nav-item" style="width:36px;"></div>
+                  <div class="mock-nav-item" style="width:52px;"></div>
+                </div>
+              </div>
+
+              <!-- Hero area / dashboard -->
+              <div class="mock-hero-area">
+                <div>
+                  <div class="mock-line w60"></div>
+                  <div class="mock-line w40"></div>
+                </div>
+                <div class="mock-stats">
+                  <div class="mock-stat-c">
+                    <div class="mock-stat-n">128</div>
+                    <div class="mock-stat-b"></div>
+                  </div>
+                  <div class="mock-stat-c">
+                    <div class="mock-stat-n">47</div>
+                    <div class="mock-stat-b"></div>
+                  </div>
+                  <div class="mock-stat-c">
+                    <div class="mock-stat-n">96%</div>
+                    <div class="mock-stat-b"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Table rows -->
+              <div class="d-flex flex-column gap-2">
+                <div class="mock-table-row">
+                  <div class="mock-cell" style="width:30%;"></div>
+                  <div class="mock-cell" style="width:22%;"></div>
+                  <div class="mock-cell" style="width:18%;"></div>
+                </div>
+                <div class="mock-table-row">
+                  <div class="mock-cell" style="width:26%;"></div>
+                  <div class="mock-cell" style="width:25%;"></div>
+                  <div class="mock-cell" style="width:15%;"></div>
+                </div>
+                <div class="mock-table-row">
+                  <div class="mock-cell" style="width:32%;"></div>
+                  <div class="mock-cell" style="width:20%;"></div>
+                  <div class="mock-cell" style="width:20%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJETS (aperçu)
+       ============================================================ -->
+  <section class="section-pad" id="projets" aria-labelledby="projets-title">
+    <div class="container">
+      <div class="section-header d-flex justify-content-between align-items-end flex-wrap gap-3" data-aos="fade-up">
+        <div>
+          <span class="section-tag">Réalisations</span>
+          <h2 id="projets-title">Projets qui<br><span class="text-gradient">parlent d'eux-mêmes</span></h2>
+        </div>
+        <a href="projets.html" class="btn-ghost" aria-label="Voir tous les projets">
+          Voir tous les projets
+          <i class="ri-arrow-right-line" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- LandSafe -->
+        <a href="#landsafe" class="project-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="project-cover cover-ls">
+            <div class="project-cover-inner">
+              <i class="ri-map-pin-2-line project-cover-icon" aria-hidden="true"></i>
+            </div>
+            <span class="project-status-badge status-live">En ligne</span>
+          </div>
+          <div class="project-body">
+            <div class="project-cat">Application Web</div>
+            <h3>LandSafe</h3>
+            <p>Gestion foncière sécurisée. Digitalisation complète des processus de gestion des biens fonciers avec traçabilité et sécurisation des données.</p>
+            <div class="project-tags">
+              <span class="project-tag">PHP</span>
+              <span class="project-tag">Laravel</span>
+              <span class="project-tag">MySQL</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Portfolio -->
+        <a href="#" class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-cover cover-pf">
+            <div class="project-cover-inner">
+              <i class="ri-user-3-line project-cover-icon" aria-hidden="true"></i>
+            </div>
+            <span class="project-status-badge status-live">Ce site</span>
+          </div>
+          <div class="project-body">
+            <div class="project-cat">Site Vitrine</div>
+            <h3>Portfolio Studio Digital</h3>
+            <p>Site portfolio premium conçu comme une vitrine d'agence digitale. Design sombre, animations fluides, pensé pour convertir des visiteurs en clients.</p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">Bootstrap</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Projet futur -->
+        <a href="projets.html" class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-cover cover-s1">
+            <div class="project-cover-inner">
+              <i class="ri-rocket-2-line project-cover-icon" aria-hidden="true"></i>
+            </div>
+            <span class="project-status-badge status-soon">Bientôt</span>
+          </div>
+          <div class="project-body">
+            <div class="project-cat">SaaS</div>
+            <h3>Projet SaaS en développement</h3>
+            <p>Nouvelle solution SaaS en cours de construction. Architecture moderne, intégration IA, pensée pour résoudre un problème métier concret.</p>
+            <div class="project-tags">
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">Laravel</span>
+              <span class="project-tag">IA</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STACK TECHNIQUE
+       ============================================================ -->
+  <section class="section-pad section-alt" id="stack" aria-labelledby="stack-title">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Technologies</span>
+        <h2 id="stack-title">Mon arsenal <span class="text-gradient">technique</span></h2>
+        <p>Des technologies maîtrisées, choisies pour leur robustesse et leur pertinence — pas pour faire une liste impressionnante.</p>
+      </div>
+
+      <div data-aos="fade-up" data-aos-delay="60">
+
+        <!-- Frontend -->
+        <div class="stack-cat">
+          <div class="stack-cat-label">Frontend</div>
+          <div class="stack-items">
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+              <span class="stack-item-name">HTML5</span>
+            </div>
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+              <span class="stack-item-name">CSS3</span>
+            </div>
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+              <span class="stack-item-name">JavaScript</span>
+            </div>
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+              <span class="stack-item-name">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="stack-cat">
+          <div class="stack-cat-label">Backend</div>
+          <div class="stack-items">
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP">
+              <span class="stack-item-name">PHP</span>
+            </div>
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel">
+              <span class="stack-item-name">Laravel</span>
+            </div>
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js">
+              <span class="stack-item-name">Node.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Base de données -->
+        <div class="stack-cat">
+          <div class="stack-cat-label">Base de données</div>
+          <div class="stack-items">
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">
+              <span class="stack-item-name">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CMS & Outils -->
+        <div class="stack-cat">
+          <div class="stack-cat-label">CMS & Outils</div>
+          <div class="stack-items">
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg" alt="WordPress">
+              <span class="stack-item-name">WordPress</span>
+            </div>
+            <div class="stack-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+              <span class="stack-item-name">Git / GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- IA & Automatisation -->
+        <div class="stack-cat">
+          <div class="stack-cat-label">IA & Automatisation</div>
+          <div class="stack-items">
+            <div class="stack-item">
+              <i class="ri-robot-2-line" style="font-size:1.6rem;color:var(--accent);width:26px;display:flex;align-items:center;justify-content:center;" aria-hidden="true"></i>
+              <span class="stack-item-name">Outils IA</span>
+            </div>
+            <div class="stack-item">
+              <i class="ri-flashlight-line" style="font-size:1.6rem;color:var(--accent);width:26px;display:flex;align-items:center;justify-content:center;" aria-hidden="true"></i>
+              <span class="stack-item-name">Automatisation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- En cours d'apprentissage -->
+        <div class="stack-cat">
+          <div class="stack-cat-label" style="color:var(--accent);border-color:var(--accent-border);">
+            En progression continue
+          </div>
+          <div class="stack-items">
+            <div class="stack-item" style="opacity:0.65;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React">
+              <span class="stack-item-name">React</span>
+            </div>
+            <div class="stack-item" style="opacity:0.65;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js">
+              <span class="stack-item-name">Next.js</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       À PROPOS
+       ============================================================ -->
+  <section class="section-pad" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <!-- Photo gauche -->
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="about-photo-wrap">
+            <div class="about-photo-frame">
+              <img src="img/WhatsApp Image 2026-04-23 at 12.00.11.jpeg"
+                   alt="HOUSSOU Farel — Développeur Full Stack"
+                   class="about-photo">
+            </div>
+            <div class="about-card">
+              <div class="num">2026</div>
+              <div class="lbl">Licence Pro</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenu droite -->
+        <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+          <div class="about-content">
+            <span class="section-tag">À propos</span>
+            <h2 id="about-title" class="mb-3">
+              Développeur Full Stack &<br>
+              <span class="text-gradient">Concepteur de Solutions</span>
+            </h2>
+
+            <p>
+              Je suis HOUSSOU Farel, développeur web full stack en fin de cursus pour l'obtention de ma Licence Professionnelle.
+              Mais mon apprentissage du développement ne s'est jamais limité à un cadre académique — il est né d'une curiosité profonde
+              pour la résolution de problèmes concrets par le code.
+            </p>
+
+            <p>
+              Mon approche est celle d'un concepteur autant que d'un développeur. Je ne me contente pas d'implémenter des fonctionnalités :
+              je réfléchis aux systèmes, aux architectures, aux parcours utilisateurs. LandSafe en est la preuve concrète — une application née
+              d'un vrai problème, construite avec une vraie logique produit.
+            </p>
+
+            <p>
+              Je me perfectionne chaque jour. React, Next.js et d'autres technologies modernes font partie de ma trajectoire actuelle.
+              Je considère que l'apprentissage continu n'est pas une option — c'est une posture professionnelle.
+            </p>
+
+            <div class="about-quote">
+              <p>"Un bon développeur écrit du code. Un excellent développeur résout des problèmes."</p>
+            </div>
+
+            <div class="about-highlights">
+              <div class="about-hl">
+                <i class="ri-graduation-cap-line" aria-hidden="true"></i>
+                Licence Pro en cours (2026)
+              </div>
+              <div class="about-hl">
+                <i class="ri-loop-left-line" aria-hidden="true"></i>
+                Apprentissage continu
+              </div>
+              <div class="about-hl">
+                <i class="ri-map-pin-line" aria-hidden="true"></i>
+                Disponible à distance
+              </div>
+            </div>
+
+            <div class="mt-4 d-flex gap-3 flex-wrap">
+              <a href="contact.html" class="btn-accent">
+                Travailler ensemble
+                <i class="ri-arrow-right-line" aria-hidden="true"></i>
+              </a>
+              <a href="https://github.com/FarelHOUSSOU" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                <i class="ri-github-fill" aria-hidden="true"></i>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA FINAL
+       ============================================================ -->
+  <section class="section-pad cta-section" id="contact-cta" aria-labelledby="cta-title">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <div class="container" style="position:relative;z-index:1;">
+      <div data-aos="fade-up">
+        <span class="section-tag" style="justify-content:center;">Nouvelle collaboration</span>
+        <h2 id="cta-title">
+          Vous avez un projet en tête ?
+        </h2>
+        <p>
+          Que ce soit un site vitrine, une application web, une solution SaaS ou un besoin d'intégration IA —
+          parlons-en. Je vous accompagne de la conception à la mise en production, avec rigueur et méthode.
+        </p>
+        <a href="contact.html" class="btn-accent glow" style="font-size:1rem;padding:16px 40px;">
+          Démarrer un projet
+          <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
+        </a>
+
+        <div class="cta-info">
+          <div class="cta-info-item">
+            <i class="ri-time-line" aria-hidden="true"></i>
+            Réponse sous 24h
+          </div>
+          <div class="cta-info-item">
+            <i class="ri-file-list-3-line" aria-hidden="true"></i>
+            Devis gratuit
+          </div>
+          <div class="cta-info-item">
+            <i class="ri-global-line" aria-hidden="true"></i>
+            Disponible à distance
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" aria-label="Retour à l'accueil">
+            <div class="logo-mark" aria-hidden="true">HF</div>
+            <div>
+              <div class="logo-name">HOUSSOU Farel</div>
+              <div class="logo-role">Full Stack Developer</div>
+            </div>
+          </a>
+          <p>Développeur Full Stack spécialisé en solutions web sur mesure, applications SaaS et intégration de l'intelligence artificielle.</p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="projets.html">Projets</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Réseaux -->
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:houssoufarel@gmail.com">houssoufarel@gmail.com</a></li>
+          </ul>
+          <div class="mt-4">
+            <h4>Réseaux</h4>
+            <div class="footer-socials" aria-label="Réseaux sociaux">
+              <a href="https://github.com/FarelHOUSSOU" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+                <i class="ri-github-fill" aria-hidden="true"></i>
+              </a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                <i class="ri-linkedin-fill" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 HOUSSOU Farel. Tous droits réservés.</p>
+        <p>Conçu & développé avec précision.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
